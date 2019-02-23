@@ -1,0 +1,49 @@
+Тексти для опрацювання можуть отримуватися з текстового файлу, або веб сторінки
+Код для отримання тексту міститься у директорії examples, модулі text_utils.py.
+Документація функціїї для отримання тексту з веб сторінки:
+<syntaxhighlight lang="Python" line='line'>
+def get_text_url(url: str):
+    '''Function returns article text from given url.
+    
+    Arguments:
+        url {str} -- URL to download article text.
+    
+    Returns:
+        str -- Return article text from given url.
+    '''
+</syntaxhighlight>
+Для роботи з текстом використовується бібліотека nltk, приклади роботи з нею у директорії examples, модулі preprocessing.py.
+Документація даних функцій:
+<syntaxhighlight lang="Python" line='line'>
+def sanitize_sentence(articles: list):
+    '''Function removes all non alphabet symbols from articles.
+
+    Arguments:
+        articles {list} -- List of lists with sentences.
+
+    Returns:
+        [list] -- List of list with sanitized sentences.
+    '''
+</syntaxhighlight>
+<syntaxhighlight lang="Python" line='line'>
+def remove_stopwords(sentence: list):
+    '''Function removes stopwords from sentence.
+
+    Arguments:
+        sentence {list} -- Sentence in english language.
+
+    Returns:
+        str -- Sentence without stopwords.
+    '''
+</syntaxhighlight>
+<syntaxhighlight lang="Python" line='line'>
+def tokenize(article_text: list):
+    '''Function tokenizes sentences into words.
+
+    Arguments:
+        article_text {list} -- List of sentences.
+
+    Returns:
+        list -- List of lists with tokenized sentences.
+    '''
+</syntaxhighlight>
