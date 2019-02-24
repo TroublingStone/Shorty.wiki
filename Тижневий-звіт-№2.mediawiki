@@ -1,6 +1,6 @@
 *Завантажив stopwords для англійської мови та дізнався як їх використовувати.
 *Прочитав статтю про  алгоритми для обрахування word embeddings.
-*Розробив модуль для роботи з word embeddings /Summarizer/embeddings.py .
+*Розробив модуль для роботи з word embeddings (/Summarizer/embeddings.py) .
 *Підготував вимогу на систему.
 
 '''Проблеми:'''
