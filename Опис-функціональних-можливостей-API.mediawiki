@@ -2,7 +2,8 @@
 Код для отримання тексту міститься у директорії examples, модулі text_utils.py.
 Документація функціїї для отримання тексту з веб сторінки:
 
- <nowiki> get_text_url(url: str):
+ <nowiki> 
+    get_text_url(url: str):
     """Function returns article text from given url.
     
     Arguments:
