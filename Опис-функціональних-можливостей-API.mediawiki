@@ -16,32 +16,32 @@ def get_text_url(url: str):
 Документація даних функцій:
 <nowiki>
 def sanitize_sentence(articles: list):
-    '''Function removes all non alphabet symbols from articles.
+    """Function removes all non alphabet symbols from articles.
 
     Arguments:
         articles {list} -- List of lists with sentences.
 
     Returns:
         [list] -- List of list with sanitized sentences.
-    '''
+    """
 
 def remove_stopwords(sentence: list):
-    '''Function removes stopwords from sentence.
+    """Function removes stopwords from sentence.
 
     Arguments:
         sentence {list} -- Sentence in english language.
 
     Returns:
         str -- Sentence without stopwords.
-    '''
+    """
 
 def tokenize(article_text: list):
-    '''Function tokenizes sentences into words.
+    """Function tokenizes sentences into words.
 
     Arguments:
         article_text {list} -- List of sentences.
 
     Returns:
         list -- List of lists with tokenized sentences.
-    '''
-<nowiki>
+    """
+</nowiki>
