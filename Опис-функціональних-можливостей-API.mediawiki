@@ -1,15 +1,7 @@
 Тексти для опрацювання можуть отримуватися з текстового файлу, або веб сторінки
 Код для отримання тексту міститься у директорії examples, модулі text_utils.py.
 Документація функціїї для отримання тексту з веб сторінки:
- <nowiki> get_text_url(url: str):
-    """Function returns article text from given url.
-    
-    Arguments:
-        url {str} -- URL to download article text.
-    
-    Returns:
-        str -- Return article text from given url.
-    """</nowiki>
+
 Для роботи з текстом використовується бібліотека nltk, приклади роботи з нею у директорії examples, модулі preprocessing.py.
 Документація даних функцій:
 
