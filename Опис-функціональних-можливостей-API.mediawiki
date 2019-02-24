@@ -2,7 +2,7 @@
 Код для отримання тексту міститься у директорії examples, модулі text_utils.py.
 Документація функціїї для отримання тексту з веб сторінки:
 
- <nowiki> def get_text_url(url: str):
+ <nowiki>def get_text_url(url: str):
     '''Function returns article text from given url.
     
     Arguments:
@@ -24,8 +24,8 @@
     Returns:
         [list] -- List of list with sanitized sentences.
     """
-
-def remove_stopwords(sentence: list):
+</nowiki>
+ <nowiki> def remove_stopwords(sentence: list):
     """Function removes stopwords from sentence.
 
     Arguments:
@@ -34,8 +34,8 @@ def remove_stopwords(sentence: list):
     Returns:
         str -- Sentence without stopwords.
     """
-
-def tokenize(article_text: list):
+</nowiki>
+ <nowiki> def tokenize(article_text: list):
     """Function tokenizes sentences into words.
 
     Arguments:
