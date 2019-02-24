@@ -2,7 +2,7 @@
 Код для отримання тексту міститься у директорії examples, модулі text_utils.py.
 Документація функціїї для отримання тексту з веб сторінки:
 
- <nowiki>def get_text_url(url: str):
+ <nowiki> def get_text_url(url: str):
     '''Function returns article text from given url.
     
     Arguments:
@@ -15,7 +15,7 @@
 Для роботи з текстом використовується бібліотека nltk, приклади роботи з нею у директорії examples, модулі preprocessing.py.
 Документація даних функцій:
 
- <nowiki>def sanitize_sentence(articles: list):
+ <nowiki> def sanitize_sentence(articles: list):
     """Function removes all non alphabet symbols from articles.
 
     Arguments:
