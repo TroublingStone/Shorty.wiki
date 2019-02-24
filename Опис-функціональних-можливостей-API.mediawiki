@@ -10,8 +10,7 @@
     
     Returns:
         str -- Return article text from given url.
-    """
-</nowiki>
+    """</nowiki>
 Для роботи з текстом використовується бібліотека nltk, приклади роботи з нею у директорії examples, модулі preprocessing.py.
 Документація даних функцій:
 
