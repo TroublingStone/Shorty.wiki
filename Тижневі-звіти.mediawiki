@@ -1,4 +1,5 @@
 ===Тижневий звіт №1===
+
 *Прочитав статтю A Quick Introduction to Text Summarization in Machine Learning by Dr. Michael J. Garbade. 
 *Завантажив Word Embeddings для англійської мови від Stanfrod NLP.
 *Переглянув книжку Natural Language Processing with Python – S. Bird, E. Klein, E. Loper.
@@ -7,6 +8,7 @@
 *Підготував опис проекту.
 
 ===Тижневий звіт №2===
+
 *Завантажив stopwords для англійської мови та дізнався як їх використовувати.
 *Прочитав статтю про  алгоритми для обрахування word embeddings.
 *Розробив модуль для роботи з word embeddings (/Summarizer/embeddings.py) .
