@@ -48,3 +48,6 @@
 *Прочитав статтю про написання власних шарів Keras
 *Розробив власний шар (Text_Sumarizer/Summarizer/recursive_loop.py)
 
+===Тижневий звіт №7===
+*Прочитав статтю Extractive Text Summarization Using Neural Networks
+*Почав реалізовувати архітектуру нейронної мережі
