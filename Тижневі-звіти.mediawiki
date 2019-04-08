@@ -49,5 +49,5 @@
 *Розробив власний шар (Text_Sumarizer/Summarizer/recursive_loop.py)
 
 ===Тижневий звіт №7===
-*Прочитав статтю Extractive Text Summarization Using Neural Networks
+*Прочитав статтю Extractive Text Summarization Using Neural Networks [https://heartbeat.fritz.ai/extractive-text-summarization-using-neural-networks-5845804c7701]
 *Почав реалізовувати архітектуру нейронної мережі
