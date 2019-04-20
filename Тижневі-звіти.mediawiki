@@ -51,3 +51,15 @@
 ===Тижневий звіт №7===
 *Прочитав статтю Extractive Text Summarization Using Neural Networks [https://heartbeat.fritz.ai/extractive-text-summarization-using-neural-networks-5845804c7701]
 *Почав реалізовувати архітектуру нейронної мережі
+
+===Тижневий звіт №8===
+*Виправив вразливість в необхідних бібліотеках
+*Почав написаня класу , який використовує алгоритм TextRank
+*Написав модуль data.py (Text_Sumarizer/TextRank/data.py), який завнтажує дані для роботи алгоритму TextRank, якщо це потрібно.
+
+===Тижневий звіт №9===
+*Доповнив модуль data.py (Text_Sumarizer/TextRank/data.py) завантаженням данних, які є завеликими для їх збереження на github
+*Написав модуль textrank.py (Text_Sumarizer/TextRank/textrank.py), який містить клас, що імплементує TextRank алгоритм
+
+===Тижневий звіт №10===
+
