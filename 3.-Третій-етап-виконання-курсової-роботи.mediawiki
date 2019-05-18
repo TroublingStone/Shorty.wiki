@@ -1,4 +1,4 @@
-===ADT Vocabulary (Text_Sumarizer/TextRank/textrank.py)===
+===ADT Vocabulary (Text_Sumarizer/Summarizer/vocabulary.py)===
 [[https://github.com/LilJohny/Text_Summarizer/blob/master/wiki/vocabulary.png]]<br>
 *Даний тип надає інтерфейс для створення словника заданого розміру з word embeddings, при цьому вхідний текст може містити більше унікальних слів.
 **Такий підхід дає можливість гнучко налаштовувати узагальнення, не використовуючи надлишкові дані та час для обчислень.
